@@ -2,13 +2,15 @@
 // Diferença importante: as medições "sem sinal" exigem que o app abra
 // SEM internet, então guardamos também os arquivos do Next.js (_next/static)
 // conforme são usados, e os tiles do mapa que o usuário já viu.
-const CACHE_APP = 'pegasinal-app-v2';
+const CACHE_APP = 'pegasinal-app-v3';
 const CACHE_TILES = 'pegasinal-tiles-v1';
 const LIMITE_TILES = 800;
 const ASSETS_TO_CACHE = [
   '/',
   '/manifest.json',
   '/icons/icon.svg',
+  '/icons/icon-192.png',
+  '/icons/icon-512.png',
   '/offline.html',
   '/medicoes-exemplo.geojson'
 ];

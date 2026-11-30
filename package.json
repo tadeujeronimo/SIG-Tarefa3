@@ -1,7 +1,10 @@
 {
-  "name": "pegasinal-app",
-  "version": "0.1.0",
+  "name": "sig-tarefa3",
+  "version": "1.0.0",
   "private": true,
+  "description": "PegaSinal: mapa colaborativo de cobertura celular em Next.js, Leaflet e PWA (SIG-Web, Projeto Final)",
+  "author": "Tadeu dos Santos Jerônimo <tadeus.jeronimo@gmail.com>",
+  "license": "MIT",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

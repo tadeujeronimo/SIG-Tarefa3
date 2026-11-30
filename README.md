@@ -6,6 +6,16 @@ Este é o protótipo funcional da proposta entregue em PDF. Ele segue a mesma es
 
 ---
 
+## Demonstração
+
+- **Aplicativo publicado:** https://sig-tarefa3-tadeujeronimo.vercel.app
+- **Área de estudo:** Sobral (CE), UTM fuso 24S (EPSG:31984)
+- **Dados de exemplo:** 790 medições fictícias ao redor de Sobral, só para o mapa não abrir vazio (podem ser desligadas na aba **Dados**)
+
+Para testar o GPS e o modo offline, abra o link no celular e use **"Adicionar à tela inicial"**.
+
+---
+
 ## Funcionalidades implementadas
 
 | Tela | O que faz | Conceitos da disciplina |
