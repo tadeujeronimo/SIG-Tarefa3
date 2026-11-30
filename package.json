@@ -1,0 +1,23 @@
+{
+  "name": "pegasinal-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "exemplo": "node scripts/gerar-exemplo.mjs"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4",
+    "next": "16.4.4",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-leaflet": "^5.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^9",
+    "eslint-config-next": "16.4.4"
+  }
+}
